@@ -1,0 +1,20 @@
+﻿# Virtual Environment
+.env
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.class
+*.ipynb_checkpoints/
+
+# Vector Database lokal
+vectorstore/chroma_db/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+

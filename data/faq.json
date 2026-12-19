@@ -1,0 +1,95 @@
+{
+  "faq": [
+    {
+      "id": "jam-buka",
+      "intent": "tanya_jam_buka",
+      "pertanyaan_contoh": [
+        "Buka jam berapa?",
+        "Jam operasionalnya gimana?",
+        "Hari minggu buka?"
+      ],
+      "jawaban": "Himar Coffee buka Senin sampai Kamis pukul 07.00 sampai 22.00 WIB, dan Jumat sampai Minggu pukul 07.00 sampai 23.00 WIB. Jam layanan online sama dengan jam buka kedai.",
+      "status": "siap"
+    },
+    {
+      "id": "lokasi",
+      "intent": "tanya_lokasi",
+      "pertanyaan_contoh": [
+        "Alamatnya di mana?",
+        "Lokasinya dimana kak?",
+        "Ada link Google Maps?"
+      ],
+      "jawaban": "Himar Coffee ada di Garut. Alamat lengkapnya: Jl. Ahmad Yani No.202, Kota Wetan, Kec. Garut Kota, Kabupaten Garut, Jawa Barat 44111. Lokasi di peta: https://www.google.com/maps/place/himar+coffee/data=!4m2!3m1!1s0x2e68b1d4af657e33:0xf3dcfe8cee744976",
+      "status": "siap"
+    },
+    {
+      "id": "tiket-event",
+      "intent": "tanya_event",
+      "kata_kunci": ["tiket","beli tiket","pesan tiket","booking tiket","order tiket","bayar tiket","harga tiket","dapat tiket"],
+      "jawaban": "Tiket event dibeli lewat website, di keranjang yang sama dengan menu makanan dan minuman. Kode Order ID yang muncul setelah checkout berlaku sebagai tiketnya.",
+      "status": "siap"
+    },
+    {
+      "id": "event-rutin",
+      "intent":"tanya_event",
+      "kata_kunci": ["event","acara","kegiatan","rutin","minggu ini","akhir pekan","malam minggu","live music","akustik","workshop","nobar","jadwal","agenda"],
+      "jawaban": "Himar Coffee mengadakan acara setiap malam minggu. Acaranya bisa berbeda tiap minggu, jadi untuk jenis acara, jam, dan tiket pada malam minggu tertentu, kakak bisa cek website Himar Coffee atau tanya langsung ke staf.",
+      "status": "siap"
+    },
+    {
+      "id": "promo",
+      "intent": "tanya_promo",
+      "pertanyaan_contoh": ["Ada promo?", "Ada diskon mahasiswa?"],
+      "jawaban": "Untuk info promo dan diskon terbaru, kakak bisa cek website Himar Coffee atau tanya langsung ke staf ya.",
+      "status": "siap"
+    },
+    {
+      "id": "cara-datang-dan-antar",
+      "intent": "tanya_pemesanan",
+      "kata_kunci": ["ojek", "ojol", "grab", "gofood", "shopee", "antar", "delivery", "bawa pulang", "takeaway"],
+      "jawaban": "Untuk pesanan online bisa melalui GoFood, ShopeeFood, dan Website resmi ya kak Kakak juga bisa makan di tempat (dine-in) atau dibawa pulang (takeaway).",
+      "status": "siap"
+    },
+    {
+      "id": "pembayaran",
+      "intent": "tanya_pemesanan",
+      "kata_kunci": ["qris", "bayar", "pembayaran", "transfer", "debit", "tunai", "cash", "ewallet"],
+      "jawaban": "Himar Coffee menerima pembayaran lewat scan QRIS, transfer bank / e-wallet, kartu debit, maupun tunai.",
+      "status": "siap"
+    },
+    {
+      "id": "cara-pesan",
+      "intent": "tanya_pemesanan",
+      "kata_kunci": ["pesan", "order", "beli", "website", "web"],
+      "jawaban": "Pesanan dibuat lewat website Himar Coffee. Pilih menu atau tiket event, masukkan ke keranjang, lalu checkout. Menu dan tiket event bisa dibeli dalam satu keranjang. Setelah checkout, kakak akan dapat Kode Order ID sebagai bukti pesanan atau tiket.",
+      "status": "siap"
+    },
+    {
+      "id": "stok",
+      "intent": "tanya_menu",
+      "pertanyaan_contoh": [
+        "Menu X masih ada?",
+        "Stoknya ada?"
+      ],
+      "jawaban": "Ketersediaan menu berubah terus mengikuti pesanan yang masuk. Untuk yang paling akurat, cek langsung di website saat memesan.",
+      "status": "siap"
+    }
+  ],
+  "balasan_tetap": {
+    "sapaan": {
+      "umum": [
+        "Halo kak, selamat datang di Himar Coffee. Ada yang bisa dibantu?",
+        "Hai kak! Mau tanya soal menu, harga, atau event?"
+      ],
+      "berwaktu": "Selamat {waktu} kak, selamat datang di Himar Coffee. Ada yang bisa dibantu?",
+      "salam": "Waalaikumsalam kak, selamat datang di Himar Coffee. Ada yang bisa dibantu?"
+    },
+    "pamitan": [
+      "Sama-sama kak, makasih sudah mampir. Sampai ketemu di Himar Coffee!",
+      "Siap kak, kalau ada yang mau ditanyakan lagi, chat aja ya."
+    ],
+    "fallback": "Maaf kak, aku cuma bisa bantu soal Himar Coffee, seperti menu, harga, event, dan cara pesan.",
+    "keluhan": "Mohon maaf banget atas ketidaknyamanannya kak. Keluhannya sudah kami teruskan ke pemilik.",
+    "tanya_pemesanan": "Pesan lewat website Himar Coffee ya kak: pilih menu, masukkan ke keranjang, lalu checkout. Nanti kakak dapat Kode Order ID sebagai bukti pesanan."
+  }
+}

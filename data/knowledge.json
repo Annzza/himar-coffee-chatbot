@@ -1,0 +1,1023 @@
+{
+  "sumber": "Dataset_Himar_Coffee_Harga_Terbaru.xlsx",
+  "catatan": "Stok dan sisa tiket sengaja tidak dimasukkan karena berubah setiap ada pesanan; ambil langsung dari sistem website.",
+  "dokumen": [
+    {
+      "id": "produk-1",
+      "jenis": "produk",
+      "judul": "The Lost Sheep",
+      "teks": "The Lost Sheep termasuk kategori Signature Coffee. Perpaduan 60% kopi full-bodied dengan tingkat keasaman cerah dan 40% ekstrak buah beri. Sensasi rasa segar dengan hasil akhir menyerupai karakter wine. Harganya Rp45.000 (cold). Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Signature Coffee",
+        "direkomendasikan": true,
+        "harga_min": 45000,
+        "harga_max": 45000
+      }
+    },
+    {
+      "id": "produk-2",
+      "jenis": "produk",
+      "judul": "Merry Gloss",
+      "teks": "Merry Gloss termasuk kategori Signature Coffee. Paduan 70% kopi kuat dengan 30% nuansa bourbon. Aromatik karamel, vanila, dan kayu. Harganya Rp45.000 (cold). Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Signature Coffee",
+        "direkomendasikan": true,
+        "harga_min": 45000,
+        "harga_max": 45000
+      }
+    },
+    {
+      "id": "produk-3",
+      "jenis": "produk",
+      "judul": "Dark Terror",
+      "teks": "Dark Terror termasuk kategori Signature Coffee. Kombinasi presisi 55% kopi pekat pahit intens dan 45% madu alami. Harganya Rp45.000 (cold). Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Signature Coffee",
+        "direkomendasikan": true,
+        "harga_min": 45000,
+        "harga_max": 45000
+      }
+    },
+    {
+      "id": "produk-4",
+      "jenis": "produk",
+      "judul": "Jegeur Bageur",
+      "teks": "Jegeur Bageur termasuk kategori Signature Coffee. Minuman Cold Brew menggunakan Kopi Papandayan distok chiller 42 jam (Notes: Caramel, Chocolate, Nuts). Harganya Rp45.000 (cold). Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Signature Coffee",
+        "direkomendasikan": true,
+        "harga_min": 45000,
+        "harga_max": 45000
+      }
+    },
+    {
+      "id": "produk-5",
+      "jenis": "produk",
+      "judul": "Brew Warden",
+      "teks": "Brew Warden termasuk kategori Signature Coffee. Konsentrat Kopi yang terbuat dari Kopi Gayo. Harganya Rp250.000 (cold). Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Signature Coffee",
+        "direkomendasikan": true,
+        "harga_min": 250000,
+        "harga_max": 250000
+      }
+    },
+    {
+      "id": "produk-6",
+      "jenis": "produk",
+      "judul": "Espresso",
+      "teks": "Espresso termasuk kategori Coffee Based. Menggunakan Kopi Arabika, disajikan panas dengan crema pekat. Harganya Rp12.000 (hot).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 12000,
+        "harga_max": 12000
+      }
+    },
+    {
+      "id": "produk-7",
+      "jenis": "produk",
+      "judul": "Espresso on the Rock",
+      "teks": "Espresso on the Rock termasuk kategori Coffee Based. Espresso yang ditambahkan Es batu. Harganya Rp12.000 (cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 12000,
+        "harga_max": 12000
+      }
+    },
+    {
+      "id": "produk-8",
+      "jenis": "produk",
+      "judul": "Americano",
+      "teks": "Americano termasuk kategori Coffee Based. Single/Double Shot Espresso ditambahkan air. Disajikan panas atau dingin. Harganya Rp17.000 untuk hot dan Rp18.000 untuk cold.",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 17000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-9",
+      "jenis": "produk",
+      "judul": "Cappuccino",
+      "teks": "Cappuccino termasuk kategori Coffee Based. Kopi Arabika espresso dipadukan steam susu dengan foam tebal. Harganya Rp25.000 (hot dan cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-10",
+      "jenis": "produk",
+      "judul": "Moccacino",
+      "teks": "Moccacino termasuk kategori Coffee Based. Espresso dipadukan dengan Chocolate dan Steam Milk. Harganya Rp25.000 untuk hot dan Rp27.000 untuk cold.",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-11",
+      "jenis": "produk",
+      "judul": "Coffee Latte",
+      "teks": "Coffee Latte termasuk kategori Coffee Based. Espresso dicampur Steam Susu lapisan foam tipis. Harganya Rp25.000 untuk hot dan Rp27.000 untuk cold.",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-12",
+      "jenis": "produk",
+      "judul": "Spanish Latte",
+      "teks": "Spanish Latte termasuk kategori Coffee Based. Espresso dipadukan dengan Susu, Creamer dan Condensed Milk. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-13",
+      "jenis": "produk",
+      "judul": "Vanilla Latte",
+      "teks": "Vanilla Latte termasuk kategori Coffee Based. Espresso dipadukan dengan Susu dan Vanilla. Harganya Rp23.000 untuk hot dan Rp25.000 untuk cold.",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 23000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-14",
+      "jenis": "produk",
+      "judul": "Hazelnut Latte",
+      "teks": "Hazelnut Latte termasuk kategori Coffee Based. Espresso dipadukan dengan Susu dan Hazelnut. Harganya Rp23.000 untuk hot dan Rp25.000 untuk cold.",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 23000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-15",
+      "jenis": "produk",
+      "judul": "Butterscotch Latte",
+      "teks": "Butterscotch Latte termasuk kategori Coffee Based. Espresso dipadukan dengan Susu dan Butterscotch. Harganya Rp27.000 (hot dan cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 27000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-16",
+      "jenis": "produk",
+      "judul": "Klepon Milky Coffee",
+      "teks": "Klepon Milky Coffee termasuk kategori Coffee Based. Espresso dipadukan dengan Susu, Pandan dan Brown Sugar. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-17",
+      "jenis": "produk",
+      "judul": "Pandan Milky Coffee",
+      "teks": "Pandan Milky Coffee termasuk kategori Coffee Based. Espresso dipadukan dengan Susu dan Pandan. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-18",
+      "jenis": "produk",
+      "judul": "Avocado Milky Coffee",
+      "teks": "Avocado Milky Coffee termasuk kategori Coffee Based. Espresso dipadukan dengan Susu dan Pandan/Avocado. Harganya Rp27.000 (cold).",
+      "metadata": {
+        "kategori": "Coffee Based",
+        "direkomendasikan": false,
+        "harga_min": 27000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-19",
+      "jenis": "produk",
+      "judul": "Ilamuna",
+      "teks": "Ilamuna termasuk kategori Mocktail Coffee. Double Shot Espresso dipadukan dengan Lemon dan Jahe. Harganya Rp27.000 (cold).",
+      "metadata": {
+        "kategori": "Mocktail Coffee",
+        "direkomendasikan": false,
+        "harga_min": 27000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-20",
+      "jenis": "produk",
+      "judul": "Brown Peach",
+      "teks": "Brown Peach termasuk kategori Mocktail Coffee. Double Shot Espresso dipadukan dengan Peach dan Brown Sugar. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Mocktail Coffee",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-21",
+      "jenis": "produk",
+      "judul": "Frosted Assault",
+      "teks": "Frosted Assault termasuk kategori Mocktail Coffee. Double Shot Espresso dipadukan dengan Mint dan Brown Sugar. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Mocktail Coffee",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-22",
+      "jenis": "produk",
+      "judul": "Strawberry Milky",
+      "teks": "Strawberry Milky termasuk kategori Milky Based. Minuman Strawberry dipadukan dengan Susu, Creamer, dan Condensed Milk. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Milky Based",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-23",
+      "jenis": "produk",
+      "judul": "Choco Milky",
+      "teks": "Choco Milky termasuk kategori Milky Based. Minuman Chocolate dipadukan dengan Susu, Creamer, dan Condensed Milk. Harganya Rp23.000 untuk hot dan Rp25.000 untuk cold.",
+      "metadata": {
+        "kategori": "Milky Based",
+        "direkomendasikan": false,
+        "harga_min": 23000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-24",
+      "jenis": "produk",
+      "judul": "Vanilla Milky",
+      "teks": "Vanilla Milky termasuk kategori Milky Based. Minuman Vanilla dipadukan dengan Susu, Creamer, dan Condensed Milk. Harganya Rp23.000 untuk hot dan Rp25.000 untuk cold.",
+      "metadata": {
+        "kategori": "Milky Based",
+        "direkomendasikan": false,
+        "harga_min": 23000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-25",
+      "jenis": "produk",
+      "judul": "Matcha Milky",
+      "teks": "Matcha Milky termasuk kategori Milky Based. Minuman Matcha dipadukan dengan Susu, Creamer, dan Condensed Milk. Harganya Rp27.000 (hot dan cold).",
+      "metadata": {
+        "kategori": "Milky Based",
+        "direkomendasikan": false,
+        "harga_min": 27000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-26",
+      "jenis": "produk",
+      "judul": "Avocado Milky",
+      "teks": "Avocado Milky termasuk kategori Milky Based. Minuman Avocado dipadukan dengan Susu, Creamer, dan Condensed Milk. Harganya Rp26.000 (hot dan cold).",
+      "metadata": {
+        "kategori": "Milky Based",
+        "direkomendasikan": false,
+        "harga_min": 26000,
+        "harga_max": 26000
+      }
+    },
+    {
+      "id": "produk-27",
+      "jenis": "produk",
+      "judul": "In the Sky",
+      "teks": "In the Sky termasuk kategori Mixed Drink. Minuman Soda dipadukan dengan Lychee, Lemon dan Lime. Harganya Rp27.000 (cold).",
+      "metadata": {
+        "kategori": "Mixed Drink",
+        "direkomendasikan": false,
+        "harga_min": 27000,
+        "harga_max": 27000
+      }
+    },
+    {
+      "id": "produk-28",
+      "jenis": "produk",
+      "judul": "Virgin Mojito",
+      "teks": "Virgin Mojito termasuk kategori Mixed Drink. Minuman Soda dipadukan dengan Lemon dan Mint. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Mixed Drink",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-29",
+      "jenis": "produk",
+      "judul": "Peach Mojito",
+      "teks": "Peach Mojito termasuk kategori Mixed Drink. Minuman Soda dipadukan dengan Peach, Lemon dan Mint. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Mixed Drink",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-30",
+      "jenis": "produk",
+      "judul": "Lychee Mojito",
+      "teks": "Lychee Mojito termasuk kategori Mixed Drink. Minuman Soda dipadukan dengan Peach, Lemon dan Mint. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Mixed Drink",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-31",
+      "jenis": "produk",
+      "judul": "Strawberry Mojito",
+      "teks": "Strawberry Mojito termasuk kategori Mixed Drink. Minuman Soda dipadukan dengan Strawberry, Lemon dan Mint. Harganya Rp25.000 (cold).",
+      "metadata": {
+        "kategori": "Mixed Drink",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-32",
+      "jenis": "produk",
+      "judul": "Regular Tea",
+      "teks": "Regular Tea termasuk kategori Tea Based. Perpaduan Black Tea dan Camomile Tea. Harganya Rp7.000 untuk hot dan Rp9.000 untuk cold.",
+      "metadata": {
+        "kategori": "Tea Based",
+        "direkomendasikan": false,
+        "harga_min": 7000,
+        "harga_max": 9000
+      }
+    },
+    {
+      "id": "produk-33",
+      "jenis": "produk",
+      "judul": "Peach Tea",
+      "teks": "Peach Tea termasuk kategori Tea Based. Perpaduan Black Tea, Camomile Tea dan Peach. Harganya Rp16.000 untuk hot dan Rp18.000 untuk cold.",
+      "metadata": {
+        "kategori": "Tea Based",
+        "direkomendasikan": false,
+        "harga_min": 16000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-34",
+      "jenis": "produk",
+      "judul": "Lychee Tea",
+      "teks": "Lychee Tea termasuk kategori Tea Based. Perpaduan Black Tea, Camomile Tea dan Lychee. Harganya Rp16.000 untuk hot dan Rp18.000 untuk cold.",
+      "metadata": {
+        "kategori": "Tea Based",
+        "direkomendasikan": false,
+        "harga_min": 16000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-35",
+      "jenis": "produk",
+      "judul": "Peppermint Tea",
+      "teks": "Peppermint Tea termasuk kategori Tea Based. Perpaduan Black Tea, Camomile Tea dan Mint. Harganya Rp16.000 untuk hot dan Rp18.000 untuk cold.",
+      "metadata": {
+        "kategori": "Tea Based",
+        "direkomendasikan": false,
+        "harga_min": 16000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-36",
+      "jenis": "produk",
+      "judul": "Nasi Goreng Himar",
+      "teks": "Nasi Goreng Himar termasuk kategori Main Course. Nasi goreng bumbu signature gurih manis + mix vegetable, sosis, telur mata sapi, kerupuk, acar. Harganya Rp25.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-37",
+      "jenis": "produk",
+      "judul": "Nasi Goreng Butter",
+      "teks": "Nasi Goreng Butter termasuk kategori Main Course. Nasi goreng aroma butter + mix vegetable, sosis, telur mata sapi, kerupuk, acar. Harganya Rp26.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 26000,
+        "harga_max": 26000
+      }
+    },
+    {
+      "id": "produk-38",
+      "jenis": "produk",
+      "judul": "Nasi Goreng Rempah",
+      "teks": "Nasi Goreng Rempah termasuk kategori Main Course. Nasi goreng bumbu rempah + daging ayam cincang dan telur mata sapi. Harganya Rp28.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 28000,
+        "harga_max": 28000
+      }
+    },
+    {
+      "id": "produk-39",
+      "jenis": "produk",
+      "judul": "Nasi Goreng Seafood",
+      "teks": "Nasi Goreng Seafood termasuk kategori Main Course. Nasi goreng bumbu seafood + udang, cumi, mix vegetable, telur mata sapi. Harganya Rp30.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 30000,
+        "harga_max": 30000
+      }
+    },
+    {
+      "id": "produk-40",
+      "jenis": "produk",
+      "judul": "Nasi Ayam Goreng Serundeng",
+      "teks": "Nasi Ayam Goreng Serundeng termasuk kategori Main Course. Ayam goreng empuk tabur serundeng + nasi, lalapan, sambal pedas. Harganya Rp30.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 30000,
+        "harga_max": 30000
+      }
+    },
+    {
+      "id": "produk-41",
+      "jenis": "produk",
+      "judul": "Nasi Ayam Bakar Rempah",
+      "teks": "Nasi Ayam Bakar Rempah termasuk kategori Main Course. Ayam bakar bumbu rempah manis gurih + nasi, lalapan, sambal kecap pedas. Harganya Rp32.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 32000,
+        "harga_max": 32000
+      }
+    },
+    {
+      "id": "produk-42",
+      "jenis": "produk",
+      "judul": "Nasi Ayam Barbeque Telur Mata Sapi",
+      "teks": "Nasi Ayam Barbeque Telur Mata Sapi termasuk kategori Main Course. Ayam fillet smoky + saus barbeque, telur mata sapi, nasi, buah ceri. Harganya Rp29.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 29000,
+        "harga_max": 29000
+      }
+    },
+    {
+      "id": "produk-43",
+      "jenis": "produk",
+      "judul": "Nasi Ayam Ketumbar Sambal Kecap",
+      "teks": "Nasi Ayam Ketumbar Sambal Kecap termasuk kategori Main Course. Ayam bumbu ketumbar + sambal kecap pedas manis. Harganya Rp26.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 26000,
+        "harga_max": 26000
+      }
+    },
+    {
+      "id": "produk-44",
+      "jenis": "produk",
+      "judul": "Nasi Telur Barendo Sambal Matah",
+      "teks": "Nasi Telur Barendo Sambal Matah termasuk kategori Main Course. Telur barendo renyah + nasi aroma daun jeruk, sambal matah. Harganya Rp18.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 18000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-45",
+      "jenis": "produk",
+      "judul": "Nasi Kulit Bumbu Sambal Goreng",
+      "teks": "Nasi Kulit Bumbu Sambal Goreng termasuk kategori Main Course. Kulit ayam krispi bumbu sambal goreng + nasi aroma daun jeruk. Harganya Rp21.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 21000,
+        "harga_max": 21000
+      }
+    },
+    {
+      "id": "produk-46",
+      "jenis": "produk",
+      "judul": "Bakmi Asin/Manis",
+      "teks": "Bakmi Asin/Manis termasuk kategori Main Course. Bakmi kenyal + topping ayam cincang, pangsit krispi, kuah kaldu, pakcoy, pangsit basah. Harganya Rp25.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 25000,
+        "harga_max": 25000
+      }
+    },
+    {
+      "id": "produk-47",
+      "jenis": "produk",
+      "judul": "Bakmi Spesial",
+      "teks": "Bakmi Spesial termasuk kategori Main Course. Bakmi kenyal + ayam cincang, bakso, pangsit, kuah kaldu terpisah. Harganya Rp35.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": true,
+        "harga_min": 35000,
+        "harga_max": 35000
+      }
+    },
+    {
+      "id": "produk-48",
+      "jenis": "produk",
+      "judul": "Mie Tek-Tek",
+      "teks": "Mie Tek-Tek termasuk kategori Main Course. Mie kuah khas Himar + telur, pakcoy, ayam cincang, tomat, bawang goreng, bawang daun. Harganya Rp23.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 23000,
+        "harga_max": 23000
+      }
+    },
+    {
+      "id": "produk-49",
+      "jenis": "produk",
+      "judul": "Mie Goreng Himar",
+      "teks": "Mie Goreng Himar termasuk kategori Main Course. Mie goreng bumbu khas + telur mata sapi, sosis, sayuran, keripik pangsit. Harganya Rp22.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 22000,
+        "harga_max": 22000
+      }
+    },
+    {
+      "id": "produk-50",
+      "jenis": "produk",
+      "judul": "Bakso Aci",
+      "teks": "Bakso Aci termasuk kategori Main Course. Bakso aci + bakso sapi berurat, tahu, pangsit kuah gurih, jeruk limau. Harganya Rp18.000.",
+      "metadata": {
+        "kategori": "Main Course",
+        "direkomendasikan": false,
+        "harga_min": 18000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-51",
+      "jenis": "produk",
+      "judul": "Sharing Platter",
+      "teks": "Sharing Platter termasuk kategori Appetizer. Perpaduan kentang goreng, nugget ayam, sosis goreng. Harganya Rp35.000.",
+      "metadata": {
+        "kategori": "Appetizer",
+        "direkomendasikan": false,
+        "harga_min": 35000,
+        "harga_max": 35000
+      }
+    },
+    {
+      "id": "produk-52",
+      "jenis": "produk",
+      "judul": "Chicken Strips",
+      "teks": "Chicken Strips termasuk kategori Appetizer. Ayam fillet panir + kentang goreng, mix vegetable, saus barbeque. Harganya Rp29.000.",
+      "metadata": {
+        "kategori": "Appetizer",
+        "direkomendasikan": false,
+        "harga_min": 29000,
+        "harga_max": 29000
+      }
+    },
+    {
+      "id": "produk-53",
+      "jenis": "produk",
+      "judul": "Chicken Tortilla",
+      "teks": "Chicken Tortilla termasuk kategori Appetizer. Tortilla panggang isi ayam, keju, mozzarella + saus mayo wijen. Harganya Rp31.000.",
+      "metadata": {
+        "kategori": "Appetizer",
+        "direkomendasikan": false,
+        "harga_min": 31000,
+        "harga_max": 31000
+      }
+    },
+    {
+      "id": "produk-54",
+      "jenis": "produk",
+      "judul": "Chicken Wings",
+      "teks": "Chicken Wings termasuk kategori Appetizer. Sayap ayam dimarinasi digoreng kering tabur bumbu minyak wijen. Harganya Rp26.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Appetizer",
+        "direkomendasikan": true,
+        "harga_min": 26000,
+        "harga_max": 26000
+      }
+    },
+    {
+      "id": "produk-55",
+      "jenis": "produk",
+      "judul": "Pangsit Tulang Rangu",
+      "teks": "Pangsit Tulang Rangu termasuk kategori Appetizer. Pangsit goreng krispi isi ayam dan tulang rangu + sambal chilli oil. Harganya Rp23.000.",
+      "metadata": {
+        "kategori": "Appetizer",
+        "direkomendasikan": false,
+        "harga_min": 23000,
+        "harga_max": 23000
+      }
+    },
+    {
+      "id": "produk-56",
+      "jenis": "produk",
+      "judul": "Pangsit Basah",
+      "teks": "Pangsit Basah termasuk kategori Appetizer. Pangsit lembut isi daging gurih + minyak bawang, chilli oil, ayam cincang. Harganya Rp20.000.",
+      "metadata": {
+        "kategori": "Appetizer",
+        "direkomendasikan": false,
+        "harga_min": 20000,
+        "harga_max": 20000
+      }
+    },
+    {
+      "id": "produk-57",
+      "jenis": "produk",
+      "judul": "Corn Ribs",
+      "teks": "Corn Ribs termasuk kategori Light Bites. Potongan jagung goreng + bumbu gurih, taburan keju, saus wijen. Harganya Rp20.000.",
+      "metadata": {
+        "kategori": "Light Bites",
+        "direkomendasikan": false,
+        "harga_min": 20000,
+        "harga_max": 20000
+      }
+    },
+    {
+      "id": "produk-58",
+      "jenis": "produk",
+      "judul": "French Fries",
+      "teks": "French Fries termasuk kategori Light Bites. Kentang goreng pilihan + bumbu gurih & parsley segar. Harganya Rp21.000.",
+      "metadata": {
+        "kategori": "Light Bites",
+        "direkomendasikan": false,
+        "harga_min": 21000,
+        "harga_max": 21000
+      }
+    },
+    {
+      "id": "produk-59",
+      "jenis": "produk",
+      "judul": "Cireng Saus Chilli Oil",
+      "teks": "Cireng Saus Chilli Oil termasuk kategori Light Bites. Cireng renyah kenyal + sambal chilli oil. Harganya Rp17.000.",
+      "metadata": {
+        "kategori": "Light Bites",
+        "direkomendasikan": false,
+        "harga_min": 17000,
+        "harga_max": 17000
+      }
+    },
+    {
+      "id": "produk-60",
+      "jenis": "produk",
+      "judul": "Mini Croissant",
+      "teks": "Mini Croissant termasuk kategori Sweet Bites. Pastry mini berlapis renyah aroma butter. Harganya Rp17.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": true,
+        "harga_min": 17000,
+        "harga_max": 17000
+      }
+    },
+    {
+      "id": "produk-61",
+      "jenis": "produk",
+      "judul": "Croissant",
+      "teks": "Croissant termasuk kategori Sweet Bites. Pastry berlapis renyah aroma butter. Harganya Rp18.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": true,
+        "harga_min": 18000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-62",
+      "jenis": "produk",
+      "judul": "Pain au Chocolat",
+      "teks": "Pain au Chocolat termasuk kategori Sweet Bites. Pastry renyah isi cokelat lumer. Harganya Rp19.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": true,
+        "harga_min": 19000,
+        "harga_max": 19000
+      }
+    },
+    {
+      "id": "produk-63",
+      "jenis": "produk",
+      "judul": "Roti Bakar Cokelat",
+      "teks": "Roti Bakar Cokelat termasuk kategori Sweet Bites. Roti bakar + isian cokelat lumer dan taburan biskuit. Harganya Rp18.000.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": false,
+        "harga_min": 18000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-64",
+      "jenis": "produk",
+      "judul": "Roti Bakar Keju",
+      "teks": "Roti Bakar Keju termasuk kategori Sweet Bites. Roti bakar + selai keju, parutan keju, susu kental manis. Harganya Rp18.000.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": false,
+        "harga_min": 18000,
+        "harga_max": 18000
+      }
+    },
+    {
+      "id": "produk-65",
+      "jenis": "produk",
+      "judul": "Roti Bakar Cokelat-Keju",
+      "teks": "Roti Bakar Cokelat-Keju termasuk kategori Sweet Bites. Roti bakar + cokelat lumer, keju, taburan biskuit. Harganya Rp19.000.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": false,
+        "harga_min": 19000,
+        "harga_max": 19000
+      }
+    },
+    {
+      "id": "produk-66",
+      "jenis": "produk",
+      "judul": "Donat",
+      "teks": "Donat termasuk kategori Sweet Bites. Cincin empuk + topping modern. Harganya Rp9.000.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": false,
+        "harga_min": 9000,
+        "harga_max": 9000
+      }
+    },
+    {
+      "id": "produk-67",
+      "jenis": "produk",
+      "judul": "Pisang Goreng",
+      "teks": "Pisang Goreng termasuk kategori Sweet Bites. Pisang goreng + keju parut dan saus karamel. Harganya Rp17.000. Menu ini termasuk yang direkomendasikan.",
+      "metadata": {
+        "kategori": "Sweet Bites",
+        "direkomendasikan": true,
+        "harga_min": 17000,
+        "harga_max": 17000
+      }
+    },
+    {
+      "id": "produk-68",
+      "jenis": "produk",
+      "judul": "Nasi",
+      "teks": "Nasi termasuk kategori Additional. Tambahan Nasi. Harganya Rp5.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 5000,
+        "harga_max": 5000
+      }
+    },
+    {
+      "id": "produk-69",
+      "jenis": "produk",
+      "judul": "Telur",
+      "teks": "Telur termasuk kategori Additional. Tambahan Telur. Harganya Rp5.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 5000,
+        "harga_max": 5000
+      }
+    },
+    {
+      "id": "produk-70",
+      "jenis": "produk",
+      "judul": "Bakso",
+      "teks": "Bakso termasuk kategori Additional. Tambahan Bakso. Harganya Rp10.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 10000,
+        "harga_max": 10000
+      }
+    },
+    {
+      "id": "produk-71",
+      "jenis": "produk",
+      "judul": "Katsu",
+      "teks": "Katsu termasuk kategori Additional. Tambahan Katsu. Harganya Rp10.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 10000,
+        "harga_max": 10000
+      }
+    },
+    {
+      "id": "produk-72",
+      "jenis": "produk",
+      "judul": "Air Mineral",
+      "teks": "Air Mineral termasuk kategori Additional. Air Mineral Botol/Gelas. Harganya Rp5.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 5000,
+        "harga_max": 5000
+      }
+    },
+    {
+      "id": "produk-73",
+      "jenis": "produk",
+      "judul": "Ice Cube",
+      "teks": "Ice Cube termasuk kategori Additional. Tambahan Es Batu. Harganya Rp2.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 2000,
+        "harga_max": 2000
+      }
+    },
+    {
+      "id": "produk-74",
+      "jenis": "produk",
+      "judul": "Ice Bucket",
+      "teks": "Ice Bucket termasuk kategori Additional. Tambahan Es Wadah Bucket. Harganya Rp5.000.",
+      "metadata": {
+        "kategori": "Additional",
+        "direkomendasikan": false,
+        "harga_min": 5000,
+        "harga_max": 5000
+      }
+    },
+    {
+      "id": "kategori-1",
+      "jenis": "kategori",
+      "judul": "Signature Coffee",
+      "teks": "Kategori Signature Coffee di Himar Coffee berisi 5 menu: The Lost Sheep, Merry Gloss, Dark Terror, Jegeur Bageur dan Brew Warden. Harganya mulai dari Rp45.000 sampai Rp250.000.",
+      "metadata": {
+        "jumlah_menu": 5
+      }
+    },
+    {
+      "id": "kategori-2",
+      "jenis": "kategori",
+      "judul": "Coffee Based",
+      "teks": "Kategori Coffee Based di Himar Coffee berisi 13 menu: Espresso, Espresso on the Rock, Americano, Cappuccino, Moccacino, Coffee Latte, Spanish Latte, Vanilla Latte, Hazelnut Latte, Butterscotch Latte, Klepon Milky Coffee, Pandan Milky Coffee dan Avocado Milky Coffee. Harganya mulai dari Rp12.000 sampai Rp27.000.",
+      "metadata": {
+        "jumlah_menu": 13
+      }
+    },
+    {
+      "id": "kategori-3",
+      "jenis": "kategori",
+      "judul": "Mocktail Coffee",
+      "teks": "Kategori Mocktail Coffee di Himar Coffee berisi 3 menu: Ilamuna, Brown Peach dan Frosted Assault. Harganya mulai dari Rp25.000 sampai Rp27.000.",
+      "metadata": {
+        "jumlah_menu": 3
+      }
+    },
+    {
+      "id": "kategori-4",
+      "jenis": "kategori",
+      "judul": "Milky Based",
+      "teks": "Kategori Milky Based di Himar Coffee berisi 5 menu: Strawberry Milky, Choco Milky, Vanilla Milky, Matcha Milky dan Avocado Milky. Harganya mulai dari Rp23.000 sampai Rp27.000.",
+      "metadata": {
+        "jumlah_menu": 5
+      }
+    },
+    {
+      "id": "kategori-5",
+      "jenis": "kategori",
+      "judul": "Mixed Drink",
+      "teks": "Kategori Mixed Drink di Himar Coffee berisi 5 menu: In the Sky, Virgin Mojito, Peach Mojito, Lychee Mojito dan Strawberry Mojito. Harganya mulai dari Rp25.000 sampai Rp27.000.",
+      "metadata": {
+        "jumlah_menu": 5
+      }
+    },
+    {
+      "id": "kategori-6",
+      "jenis": "kategori",
+      "judul": "Tea Based",
+      "teks": "Kategori Tea Based di Himar Coffee berisi 4 menu: Regular Tea, Peach Tea, Lychee Tea dan Peppermint Tea. Harganya mulai dari Rp7.000 sampai Rp18.000.",
+      "metadata": {
+        "jumlah_menu": 4
+      }
+    },
+    {
+      "id": "kategori-7",
+      "jenis": "kategori",
+      "judul": "Main Course",
+      "teks": "Kategori Main Course di Himar Coffee berisi 15 menu: Nasi Goreng Himar, Nasi Goreng Butter, Nasi Goreng Rempah, Nasi Goreng Seafood, Nasi Ayam Goreng Serundeng, Nasi Ayam Bakar Rempah, Nasi Ayam Barbeque Telur Mata Sapi, Nasi Ayam Ketumbar Sambal Kecap, Nasi Telur Barendo Sambal Matah, Nasi Kulit Bumbu Sambal Goreng, Bakmi Asin/Manis, Bakmi Spesial, Mie Tek-Tek, Mie Goreng Himar dan Bakso Aci. Harganya mulai dari Rp18.000 sampai Rp35.000.",
+      "metadata": {
+        "jumlah_menu": 15
+      }
+    },
+    {
+      "id": "kategori-8",
+      "jenis": "kategori",
+      "judul": "Appetizer",
+      "teks": "Kategori Appetizer di Himar Coffee berisi 6 menu: Sharing Platter, Chicken Strips, Chicken Tortilla, Chicken Wings, Pangsit Tulang Rangu dan Pangsit Basah. Harganya mulai dari Rp20.000 sampai Rp35.000.",
+      "metadata": {
+        "jumlah_menu": 6
+      }
+    },
+    {
+      "id": "kategori-9",
+      "jenis": "kategori",
+      "judul": "Light Bites",
+      "teks": "Kategori Light Bites di Himar Coffee berisi 3 menu: Corn Ribs, French Fries dan Cireng Saus Chilli Oil. Harganya mulai dari Rp17.000 sampai Rp21.000.",
+      "metadata": {
+        "jumlah_menu": 3
+      }
+    },
+    {
+      "id": "kategori-10",
+      "jenis": "kategori",
+      "judul": "Sweet Bites",
+      "teks": "Kategori Sweet Bites di Himar Coffee berisi 8 menu: Mini Croissant, Croissant, Pain au Chocolat, Roti Bakar Cokelat, Roti Bakar Keju, Roti Bakar Cokelat-Keju, Donat dan Pisang Goreng. Harganya mulai dari Rp9.000 sampai Rp19.000.",
+      "metadata": {
+        "jumlah_menu": 8
+      }
+    },
+    {
+      "id": "kategori-11",
+      "jenis": "kategori",
+      "judul": "Additional",
+      "teks": "Kategori Additional di Himar Coffee berisi 7 menu: Nasi, Telur, Bakso, Katsu, Air Mineral, Ice Cube dan Ice Bucket. Harganya mulai dari Rp2.000 sampai Rp10.000.",
+      "metadata": {
+        "jumlah_menu": 7
+      }
+    },
+    {
+      "id": "menu-semua",
+      "jenis": "ringkasan",
+      "judul": "Daftar lengkap menu Himar Coffee",
+      "teks": "Himar Coffee punya 74 menu yang terbagi dalam 11 kategori. Signature Coffee: The Lost Sheep, Merry Gloss, Dark Terror, Jegeur Bageur dan Brew Warden; Coffee Based: Espresso, Espresso on the Rock, Americano, Cappuccino, Moccacino, Coffee Latte, Spanish Latte, Vanilla Latte, Hazelnut Latte, Butterscotch Latte, Klepon Milky Coffee, Pandan Milky Coffee dan Avocado Milky Coffee; Mocktail Coffee: Ilamuna, Brown Peach dan Frosted Assault; Milky Based: Strawberry Milky, Choco Milky, Vanilla Milky, Matcha Milky dan Avocado Milky; Mixed Drink: In the Sky, Virgin Mojito, Peach Mojito, Lychee Mojito dan Strawberry Mojito; Tea Based: Regular Tea, Peach Tea, Lychee Tea dan Peppermint Tea; Main Course: Nasi Goreng Himar, Nasi Goreng Butter, Nasi Goreng Rempah, Nasi Goreng Seafood, Nasi Ayam Goreng Serundeng, Nasi Ayam Bakar Rempah, Nasi Ayam Barbeque Telur Mata Sapi, Nasi Ayam Ketumbar Sambal Kecap, Nasi Telur Barendo Sambal Matah, Nasi Kulit Bumbu Sambal Goreng, Bakmi Asin/Manis, Bakmi Spesial, Mie Tek-Tek, Mie Goreng Himar dan Bakso Aci; Appetizer: Sharing Platter, Chicken Strips, Chicken Tortilla, Chicken Wings, Pangsit Tulang Rangu dan Pangsit Basah; Light Bites: Corn Ribs, French Fries dan Cireng Saus Chilli Oil; Sweet Bites: Mini Croissant, Croissant, Pain au Chocolat, Roti Bakar Cokelat, Roti Bakar Keju, Roti Bakar Cokelat-Keju, Donat dan Pisang Goreng; Additional: Nasi, Telur, Bakso, Katsu, Air Mineral, Ice Cube dan Ice Bucket.",
+      "metadata": {}
+    },
+    {
+      "id": "menu-rekomendasi",
+      "jenis": "ringkasan",
+      "judul": "Menu rekomendasi dan andalan",
+      "teks": "Menu yang direkomendasikan Himar Coffee ada 18. Signature Coffee: The Lost Sheep, Merry Gloss, Dark Terror, Jegeur Bageur dan Brew Warden; Main Course: Nasi Goreng Rempah, Nasi Goreng Seafood, Nasi Ayam Goreng Serundeng, Nasi Ayam Bakar Rempah, Nasi Ayam Barbeque Telur Mata Sapi, Nasi Ayam Ketumbar Sambal Kecap, Bakmi Asin/Manis dan Bakmi Spesial; Appetizer: Chicken Wings; Sweet Bites: Mini Croissant, Croissant, Pain au Chocolat dan Pisang Goreng.",
+      "metadata": {}
+    },
+    {
+      "id": "menu-terlaris",
+      "jenis": "ringkasan",
+      "judul": "Menu paling laris dan favorit pelanggan",
+      "teks": "Untuk menu paling laris dan favorit ada Merry Gloss, Dark Terror, Jegeur Bageur, The Losh Sheep, Chicken Strip, Waffle choco dates, Pizza Hawaiian, Pizza Beef Deluxe Chese, Buffalo Fried Wings",
+      "metadata": {}
+    },
+    {
+      "id": "harga-ringkasan",
+      "jenis": "ringkasan",
+      "judul": "Kisaran harga dan pengeluaran per orang",
+      "teks": "Minuman di Himar Coffee berkisar Rp7.000 sampai Rp45.000. Makanan berat Rp18.000 sampai Rp35.000. Camilan dan roti Rp9.000 sampai Rp35.000. Ada juga Brew Warden seharga Rp250.000. Dari pesanan yang masuk di kedai, satu kali pesan biasanya menghabiskan sekitar Rp25.000, dan separuh pesanan ada di kisaran Rp22.000 sampai Rp50.000.",
+      "metadata": {
+        "median_pesanan": 25000
+      }
+    }
+  ]
+}
