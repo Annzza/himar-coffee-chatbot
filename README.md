@@ -209,3 +209,17 @@ Hasil: 10 dari 10 pertanyaan tidak dijawab di luar konteks. Pada pertanyaan nomo
 - Jika menu atau harga berubah, `knowledge.json` harus diperbarui dan indeks dibuat ulang.
 - Jawaban menu dan harga bergantung pada API Groq (cadangan Gemini), jadi butuh internet dan kuota API.
 - Intent `keluhan` hanya ditandai dan dibalas permintaan maaf. Penanganan lanjutan dilakukan staf lewat riwayat chat di halaman admin.
+
+## Deploy
+
+API chatbot di-deploy di Hugging Face Spaces dan dapat diakses online oleh back-end aplikasi.
+
+| Item | Alamat |
+|---|---|
+| Alamat dasar | `https://ainun098-himar-coffee-chatbot.hf.space` |
+| Dokumentasi Swagger | `https://ainun098-himar-coffee-chatbot.hf.space/docs` |
+| Endpoint chat | `POST https://ainun098-himar-coffee-chatbot.hf.space/chat` |
+
+Konfigurasi: kunci API (`GROQ_API_KEY` dan `GEMINI_API_KEY`) disimpan sebagai Secret di pengaturan Space, tidak ada di repositori. Aplikasi dijalankan lewat `app.py`, yang memasang API FastAPI pada Space bertipe Gradio.
+
+Catatan: Space gratis bisa tertidur kalau lama tidak dipakai, sehingga permintaan pertama sesudahnya bisa lambat (sekitar satu menit) karena model dimuat ulang.
