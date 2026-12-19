@@ -28,6 +28,42 @@ Chatbot untuk website Himar Coffee (Garut) yang menjawab pertanyaan pelanggan de
 
 **Solusi.** Model klasifikasi intent (TF-IDF + LinearSVC, 12 intent) membaca maksud pesan. Info tetap (jam buka, lokasi, cara pesan, event, promo) dijawab dari FAQ. Info menu dan harga dicari dari basis pengetahuan (RAG) lalu dirangkai jawabannya oleh LLM. Pesan di luar konteks ditolak dengan sopan, dan intent `keluhan` ikut tersimpan diriwayat chat admin.
 
+### Model AI
+
+Model AI utama adalah **klasifikasi intent** buatan sendiri. Model ini dilatih dari dataset intent yang kami tulis sendiri (986 kalimat, 12 intent) di Google Colab, dengan kode pelatihan pada `train_intent.ipynb`. Model memakai pendekatan TF-IDF + LinearSVC dan disimpan di `intent_model/saved_models/tfidf_svm.pkl`.
+
+Dataset (`intent_dataset.csv`) memiliki dua kolom, yaitu `text` (kalimat pengguna) dan `intent` (label). Intent yang dikenali chatbot:
+
+| Intent | Jumlah kalimat |
+|---|---|
+| fallback | 191 |
+| tanya_menu | 141 |
+| keluhan | 129 |
+| tanya_pemesanan | 69 |
+| tanya_menu_favorit | 62 |
+| sapaan | 60 |
+| pamitan | 60 |
+| tanya_jam_buka | 56 |
+| tanya_event | 56 |
+| tanya_harga | 55 |
+| tanya_promo | 54 |
+| tanya_lokasi | 53 |
+| **Total** | **986** |
+
+### Tahapan Preprocessing
+
+Preprocessing dilakukan oleh fungsi `clean_text` di `preprocessing.py`. Fungsi yang sama dipakai persis saat pelatihan dan saat chatbot berjalan (`predict.py`), sehingga kalimat pengguna diproses sama seperti data latih.
+
+1. **Pembersihan data.** Baris kosong dan kalimat duplikat dihapus saat dataset dibaca.
+2. **Huruf kecil dan pembersihan karakter.** Seluruh teks diubah menjadi huruf kecil, lalu tanda baca dan karakter khusus dibuang.
+   Contoh: "Halo, admin" menjadi "halo admin".
+3. **Perapian spasi dan normalisasi kata slang.** Spasi berlebih dirapikan dan kata slang diseragamkan.
+4. **Ekstraksi fitur dengan TF-IDF.** Teks bersih diubah menjadi vektor TF-IDF sebagai masukan model.
+5. **Pembagian data 80/20 (stratified).** Data dibagi menjadi 788 data latih dan 198 data uji, dengan proporsi tiap intent dijaga sama.
+
+### Penanganan Ketidakseimbangan Kelas
+
+Jumlah kalimat antarintent tidak seimbang. Rasio kelas terbanyak (`fallback`, 191) terhadap kelas tersedikit (`tanya_lokasi`, 53) adalah 3,60. Hal ini ditangani dengan `class_weight="balanced"`, sehingga kelas yang lebih sedikit diberi bobot lebih besar saat pelatihan.
 
 ## 2. Fitur Generatif (API Proprietary)
 
